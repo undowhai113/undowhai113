@@ -7,7 +7,7 @@
 
 <!-- Dynamic Typing Terminal -->
 <a href="https://undowhai.id.vn" target="_blank" rel="noopener noreferrer">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2600&pause=900&color=7DCFFF&center=true&vCenter=true&multiline=false&width=760&height=44&lines=Full-Stack+Web+Developer;60fps+GSAP+Choreography+%C2%B7+Three.js+%26+WebGL+Scenes;Next.js+%C2%B7+TypeScript+%C2%B7+Node.js+%C2%B7+FastAPI+%C2%B7+Docker" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2600&pause=900&color=7DCFFF&center=true&vCenter=true&multiline=false&width=820&height=44&lines=Full-Stack+%26+AI+Systems+Engineer;Next.js+%C2%B7+NestJS+%C2%B7+TypeScript+%C2%B7+Python+%C2%B7+.NET+8;MCP+Servers+%C2%B7+RAG+Pipelines+%C2%B7+Playwright+%26+Load+QA;60fps+GSAP+Choreography+%C2%B7+Three.js+%26+WebGL+Scenes" alt="Typing SVG" />
 </a>
 
 <br />
@@ -35,13 +35,28 @@
 
 <img align="right" width="310" src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif" alt="Developer Coding Workspace" />
 
-- 💻 **Full-Stack & Creative Developer** specializing in high-craft interfaces, spatial 3D scenes, and resilient backend services.
+- 💻 **Full-Stack & AI Systems Engineer** building production SaaS/POS platforms, custom MCP/RAG tooling, high-craft interactive web apps, and automated QA pipelines.
 - ✨ **Frontend & Motion Engineering:** crafting responsive UIs with **Next.js, React, TypeScript & Tailwind CSS** powered by **60fps GSAP, ScrollTrigger, Three.js & GLSL WebGL**.
-- ⚙️ **Backend & Infrastructure:** designing clean APIs and data flows with **Node.js, Express, FastAPI, PostgreSQL, MongoDB, Redis, Docker & Nginx**.
-- ⚡ **Philosophy:** obsessive about fluid micro-interactions, clean system boundaries, and production polish.
+- ⚙️ **Backend, AI & QA Engineering:** architecting resilient services with **NestJS, Express, Python (FastAPI), C# (.NET 8), PostgreSQL, MongoDB Vector Search, Redis/BullMQ, MCP SDK, Playwright & Docker**.
+- ⚡ **Philosophy:** security-by-design, concurrency-safe data flows, evidence-first automated testing, and fluid 60fps user experience.
 - 🌐 **Portfolio & Inquiries:** explore more at [undowhai.id.vn](https://undowhai.id.vn) or drop a message at **nguyenvanhai.01256@gmail.com**.
 
 <br clear="right" />
+
+<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" alt="Rainbow Neon Divider" />
+
+## 🚀 Selected Production Systems & Case Studies
+
+| System / Showcase | Visibility | Stack & Verified Engineering Highlights |
+| :--- | :---: | :--- |
+| **[`jev-codeguard`](https://github.com/undowhai113/jev-codeguard)** — AI Agent MCP Server & Command Firewall | Public OSS | Solo TypeScript 5.8 MCP server, deterministic `PreToolUse` command firewall, `ts-morph`/`oxlint`/`ruff` AST static auditor, live SSE Radar Portal, **46 tests**, cross-OS GitHub Actions CI. |
+| **[`fgs-logistics-web`](https://github.com/undowhai113/fgs-logistics-web)** — FGS Logistics Ltd Corporate Platform | Public | Multi-route international freight & logistics platform built with **Next.js 16, React 19, TypeScript, Tailwind v4, GSAP 3.15 & Lenis** smooth-scroll choreography + Docker standalone packaging. |
+| **[`undowhai.id.vn`](https://undowhai.id.vn)** — 3D Spatial Scroll Portfolio | Live Product | Interactive **Next.js + Three.js + GLSL Shaders + GSAP + Lenis** personal engineering portfolio. |
+| **[`ishield.vn`](https://www.ishield.vn)** — Public Cybersecurity Checker | Live Product | Privacy-first security platform (**Next.js 16, Express 5, OpenCTI, HIBP k-Anonymity**, client-side browser hashing, Stryker Mutation Testing). *(Source private)* |
+| **Commercial US Salon POS & Hardware Bridge** *(NDA)* | Client / Private | 97K+ LOC **Express 5 + Drizzle + PostgreSQL 16 + React 18** ERP/POS with Stripe, Twilio, OpenAI, custom binary **PAX A920 BroadPOS TCP** bridge (single-`.exe` Node SEA), and **118 automated test suites**. |
+| **Full-Stack E-Commerce Monorepo** *(NDA)* | Client / Private | Turborepo (**NestJS 11, Next.js 16, Prisma 7, PG 17, Redis/BullMQ, Docker/Caddy**) with `SELECT FOR UPDATE` inventory locks, **164 tests** (34 OWASP/concurrency API tests), FFmpeg video worker & 2FA/AES-GCM auth. |
+| **Enterprise Web & iOS QA / Load Automation** *(NDA)* | Client / Private | 26 Python automation scripts (**Playwright, async `httpx`, Apache JMeter 17 scenarios @ 80 CCU**, `pymobiledevice3` iOS DVT device profiling) with 197+ automated bug/telemetry evidence packs. |
+| **Realtime Multilingual RAG Assistant** *(NDA)* | Client / Private | **.NET 8 ASP.NET Core + SignalR + Next.js** multi-intent Gemini RAG chatbot backed by **MongoDB Atlas `$vectorSearch`**, reCAPTCHA v3, confidence-based human handoff & virtualized VI/EN/JA menu UI. |
 
 <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" alt="Rainbow Neon Divider" />
 
@@ -91,11 +106,22 @@
 <p>
   <img src="https://img.shields.io/badge/Backend-16161E?style=for-the-badge" alt="Backend" />
   <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
+  <img src="https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white" alt="NestJS" />
   <img src="https://img.shields.io/badge/Express-1E293B?style=for-the-badge&logo=express&logoColor=white" alt="Express" />
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=FFD43B" alt="Python" />
   <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/.NET_8-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt=".NET 8" />
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
   <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" alt="Redis" />
+</p>
+
+<p>
+  <img src="https://img.shields.io/badge/AI_%26_QA-16161E?style=for-the-badge" alt="AI & QA" />
+  <img src="https://img.shields.io/badge/MCP_Servers-7C3AED?style=for-the-badge&logo=anthropic&logoColor=white" alt="MCP Servers" />
+  <img src="https://img.shields.io/badge/RAG_%2F_Vector_Search-00ED64?style=for-the-badge&logo=mongodb&logoColor=16161E" alt="RAG / Vector Search" />
+  <img src="https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white" alt="Playwright" />
+  <img src="https://img.shields.io/badge/Apache_JMeter-D22128?style=for-the-badge&logo=apachejmeter&logoColor=white" alt="Apache JMeter" />
+  <img src="https://img.shields.io/badge/Prisma_%2F_Drizzle-2D3748?style=for-the-badge&logo=prisma&logoColor=white" alt="Prisma & Drizzle" />
 </p>
 
 <p>
